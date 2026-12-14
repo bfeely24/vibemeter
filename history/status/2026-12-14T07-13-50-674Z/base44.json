@@ -1,0 +1,9 @@
+{
+  "tool_id": "base44",
+  "checked_at": "2026-12-14T07:13:50.674Z",
+  "indicator": "minor",
+  "incident_title": null,
+  "description": "Minor service outage",
+  "http_status": 200,
+  "source_url": "https://status.base44.com/api/v2/status.json"
+}
