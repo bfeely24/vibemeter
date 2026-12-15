@@ -1,0 +1,9 @@
+{
+  "tool_id": "base44",
+  "checked_at": "2026-12-15T03:45:37.976Z",
+  "indicator": "none",
+  "incident_title": null,
+  "description": "All Systems Operational",
+  "http_status": 200,
+  "source_url": "https://status.base44.com/api/v2/status.json"
+}
